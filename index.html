@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sıfır Noktası · Zero Point — Puzzle</title>
+  <meta name="description" content="Sıfır Noktası (Zero Point) — Taşları kaydır, çarpıştır ve hepsini sıfıra indir. 15 dünyada 300 bölüm, Günlük Soru ve Sonsuz Mod.">
+  <style>
+    :root {
+      --bg: #14120F;
+      --panel: #211E1A;
+      --card: #F6F0E4;
+      --ink: #14120F;
+      --text: #F0E9DC;
+      --muted: #B3AA9B;
+      --line: #3C362E;
+      --blue: #5B8DEF;
+      --gold: #E8C252;
+      --coral: #E06B58;
+      --violet: #9B7EDE;
+      --green: #6BC167;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at 50% 0%, #24201A 0%, var(--bg) 68%);
+      color: var(--text);
+      font-family: "Futura", "Avenir Next", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 18px;
+    }
+    main {
+      max-width: 640px;
+      width: 100%;
+      background: rgba(33, 30, 26, 0.88);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 36px 28px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .tiles {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+    .tile {
+      width: 48px;
+      height: 48px;
+      border-radius: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 24px;
+      color: #14120F;
+      box-shadow: 0 4px 0 rgba(0,0,0,0.32);
+    }
+    h1 {
+      text-align: center;
+      margin: 8px 0 4px;
+      font-size: 28px;
+      letter-spacing: 0.04em;
+    }
+    .sub {
+      text-align: center;
+      color: var(--muted);
+      margin: 0 0 26px;
+      font-size: 15px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    @media (max-width: 560px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+    .box {
+      background: #1A1714;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px;
+    }
+    .box h2 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      color: var(--gold);
+    }
+    .box p {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    a.btn {
+      text-decoration: none;
+      padding: 11px 16px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 700;
+      background: #2E2A25;
+      color: var(--text);
+      border: 1px solid var(--line);
+      transition: transform 0.12s ease;
+    }
+    a.btn.primary {
+      background: var(--card);
+      color: var(--ink);
+    }
+    a.btn:hover { transform: translateY(-1px); }
+    footer {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 13px;
+      color: #8A8173;
+    }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="tiles" aria-hidden="true">
+      <div class="tile" style="background:var(--coral);transform:rotate(-3deg)">8</div>
+      <div class="tile" style="background:var(--blue);transform:rotate(2.5deg)">3</div>
+      <div class="tile" style="background:var(--gold);transform:rotate(-2deg)">5</div>
+      <div class="tile" style="background:var(--violet);transform:rotate(3deg)">5</div>
+      <div class="tile" style="background:var(--green);transform:rotate(-2.5deg)">0</div>
+    </div>
+    <h1>Sıfır Noktası · Zero Point</h1>
+    <p class="sub">Kaydır. Çıkar. Sıfırla. &nbsp;|&nbsp; Slide. Subtract. Hit Zero.</p>
+
+    <div class="grid">
+      <section class="box">
+        <h2>Türkçe</h2>
+        <p>Taşları kaydırıp çarpıştırarak farkına indir, eşit taşları sıfırla. 15 dünyada 300 bölüm, her gün herkes için aynı 6×6 Günlük Soru ve Sonsuz Mod. Sade, odaklı ve çevrimdışı oynanabilir.</p>
+      </section>
+      <section class="box" lang="en">
+        <h2>English</h2>
+        <p>Slide tiles to collide and leave their difference; match equal tiles to clear them to zero. 300 handcrafted levels across 15 worlds, a daily 6×6 puzzle, and Endless Mode. Clean, focused, and playable offline.</p>
+      </section>
+    </div>
+
+    <div class="links">
+      <a class="btn primary" href="https://app.notion.com/p/S-f-r-Noktas-Zero-Point-Gizlilik-Politikas-Privacy-Policy-4199db36758980d2b8e3cfbe684e677d">Gizlilik Politikası / Privacy Policy</a>
+      <a class="btn" href="https://app.notion.com/p/S-f-r-Noktas-Ki-isel-Verilerin-Korunmas-KVKK-Ayd-nlatma-Metni-4389db3675898045bebfc58e287fcbbf">KVKK Aydınlatma Metni</a>
+      <a class="btn" href="mailto:musab.yigit.58.ist@gmail.com">Destek / Support</a>
+    </div>
+
+    <footer>
+      © 2026 Musab Yiğit · <a href="mailto:musab.yigit.58.ist@gmail.com">musab.yigit.58.ist@gmail.com</a> · <a href="/app-ads.txt">app-ads.txt</a>
+    </footer>
+  </main>
+</body>
+</html>
